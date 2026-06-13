@@ -1,0 +1,32 @@
+House price prediction using linear regression
+
+Dataset:
+Bengaluru Housing Dataset
+
+Records Used:
+12710
+
+Features:
+- total_sqft
+- bath
+- balcony
+- bhk
+
+Machine Learning Model:
+Linear Regression
+Performance Metric:
+R² Score = 0.3911
+
+
+Observations:
+1. House price increases with square footage.
+2. Number of bathrooms positively affects price.
+3. BHK count is an important predictor.
+4. The model explains approximately 39.11% of price variation.
+5. Additional features such as location and area_type can improve accuracy.
+
+
+Conclusion:
+A Linear Regression model was successfully developed to predict house prices using housing 
+attributes. The project demonstrates data preprocessing, feature engineering, model training,
+evaluation, and visualization.
